@@ -154,7 +154,7 @@ defmodule Laminar.RcloneClient do
   High-level move command using CLI.
   """
   def move(src, dst, opts \\ %{}) do
-    args = ["move", src, dst | opts_to_flags(opts)]
+    args = [src, dst | opts_to_flags(opts)]
     execute("move", args)
   end
 
@@ -162,7 +162,7 @@ defmodule Laminar.RcloneClient do
   High-level sync command using CLI.
   """
   def sync(src, dst, opts \\ %{}) do
-    args = ["sync", src, dst | opts_to_flags(opts)]
+    args = [src, dst | opts_to_flags(opts)]
     execute("sync", args)
   end
 
@@ -170,7 +170,7 @@ defmodule Laminar.RcloneClient do
   High-level copy command using CLI.
   """
   def copy(src, dst, opts \\ %{}) do
-    args = ["copy", src, dst | opts_to_flags(opts)]
+    args = [src, dst | opts_to_flags(opts)]
     execute("copy", args)
   end
 
